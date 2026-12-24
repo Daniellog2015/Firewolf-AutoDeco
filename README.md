@@ -3,17 +3,12 @@
 One-click layout decoration for the level editor, with presets such as
 **Slaughterhouse** and **Acheron**.
 
-Targets **Geode v5.x** and **Geometry Dash 2.2081** (Windows, macOS, Android, iOS).
+Targets **Geode v6.1.0** and **Geometry Dash 2.2091** (Windows, macOS, Android, iOS).
 
-> **Read this first — build status.**
-> I wrote this against the Geode v5 docs and the community object-ID list, but I
-> could not compile it against the real Geode SDK or run it inside Geometry Dash
-> (no SDK/network in my sandbox). What I *did* verify: the whole generator
-> (`Presets` + `Generator`) compiles with `-Wall -Wextra` and passes a native test
-> under AddressSanitizer/UBSan (`tests/`). The Geode-facing files (`main.cpp`,
-> `Bridge.cpp`, `DecoPopup.cpp`) are the part most likely to need a small fix if
-> a Geode API differs from what I expect. The GitHub Actions workflow below will
-> tell you exactly what, if anything, to adjust.
+> **Build status.**
+> The mod targets Geode 6.1.0 and Geometry Dash 2.2091. The GitHub Actions
+> workflow builds Windows, macOS, Android32, and Android64 packages. The native
+> generator tests cover preset generation and level-string output.
 
 ---
 
