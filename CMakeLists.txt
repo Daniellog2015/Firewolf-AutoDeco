@@ -12,9 +12,14 @@ endif()
 
 project(AutoDeco VERSION 1.0.0)
 
-# Everything in src/ is part of the mod.
-# (tests/ is a standalone native test and is NOT built into the mod.)
-file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS src/*.cpp)
+# Everything in the repository root is part of the mod.
+set(SOURCES
+    main.cpp
+    Bridge.cpp
+    DecoPopup.cpp
+    Generator.cpp
+    Presets.cpp
+)
 
 add_library(${PROJECT_NAME} SHARED ${SOURCES})
 
